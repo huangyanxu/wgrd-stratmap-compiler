@@ -1,0 +1,36 @@
+{
+  "name": "MinimalTest",
+  "world_size": 1966080.0,
+  "max_elevation": 24000.0,
+  "water_level": 4500.0,
+  "heightfield_res": 64,
+  "lowdef_cells_per_patch": 2,
+  "highdef_cells_per_patch": 2,
+  "script": "effetmap.py",
+  "sectors": [
+    {
+      "zone_id": 0,
+      "name": "Sector_North",
+      "polygon": [
+        [200000.0, 1000000.0],
+        [900000.0, 1000000.0],
+        [900000.0, 1700000.0],
+        [200000.0, 1700000.0]
+      ]
+    },
+    {
+      "zone_id": 1,
+      "name": "Sector_South",
+      "polygon": [
+        [200000.0, 200000.0],
+        [900000.0, 200000.0],
+        [900000.0, 900000.0],
+        [200000.0, 900000.0]
+      ]
+    }
+  ],
+  "strings": {
+    "SECTOR_NORTH": "Northern Staging Sector",
+    "SECTOR_SOUTH": "Southern Beachhead"
+  }
+}
